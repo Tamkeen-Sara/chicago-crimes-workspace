@@ -61,7 +61,27 @@ Machine learning (K-means clustering) and BI dashboarding
 
 The gold layer follows a star schema centered on `fact_crimes`, with dimension tables for date, crime type, location, location type, and shift. Key columns on the fact table include arrest and domestic incident flags, corrected latitude and longitude, community area number, and ward number.
 
+![Schema diagram](docs/images/Schema.png)
+
 A separate `gold.ml_community_features` table aggregates this fact table to the community area level (77 communities) for the clustering analysis in `analysis/ML_ANALYSIS.ipynb`.
+
+## Analysis results
+
+Overall crime distribution across categories:
+
+![Overall crime distribution](docs/images/Overall_Crime_Distribution.jpeg)
+
+Crime volume by year, month, and time of day:
+
+![Temporal crime analysis](docs/images/Temporal_Crime_Analysis.jpeg)
+
+Geographic distribution of incidents across community areas:
+
+![Spatial analysis](docs/images/Spatial_Analysis.jpeg)
+
+Arrest rates broken down by crime type and district:
+
+![Arrest operational insights](docs/images/Arrest_Operational_Insights.jpeg)
 
 ## Data quality work in the silver layer
 
