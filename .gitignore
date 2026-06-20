@@ -1,0 +1,22 @@
+# Byte-compiled and cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (sourced from the Chicago Police Department portal, not versioned)
+*.csv
+*.parquet
+
+# Large binary exports
+*.pbix
+
+# OS and editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Credentials, in case any local config file is ever added
+.env
+*.key
